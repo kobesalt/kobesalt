@@ -1,4 +1,7 @@
-## Hi there 👋
+## hellooo ❗❇️
+- i'm currently learning JS, HTML, and OpenCV
+- my pronouns are she/her
+- outside of cs, i enjoy painting and reading
 
 <!--
 **kobesalt/kobesalt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
